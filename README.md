@@ -38,6 +38,7 @@ creative-design-game-development/
 ├── INSTALLATION.md
 ├── VALIDATION-REPORT.md
 ├── USER-GUIDE.md
+├── PROJECT-HANDOFF-CONTINUITY.md
 ├── SKILL.md
 ├── CORE-SKILL-v2.0.md
 ├── SPECIALIST-REFERENCE-GUIDE-v2.0.md
@@ -60,13 +61,14 @@ creative-design-game-development/
     └── handoff-document.md
 ```
 
-The repository now has **three governing Studio standards (v2.0)**: `CORE-SKILL-v2.0.md`, `SPECIALIST-REFERENCE-GUIDE-v2.0.md`, and `WORKFLOW-QA-TEMPLATES-v2.0.md`. They are the authoritative operating standards. The Agent Skills package remains **15 supporting documents**: one `SKILL.md` entry point, ten detailed discipline/practice references, and four reusable templates. The detailed references and templates are retained as supporting resources; they do not override the three governing standards.
+The repository has **three governing Studio standards (v2.0)**: `CORE-SKILL-v2.0.md`, `SPECIALIST-REFERENCE-GUIDE-v2.0.md`, and `WORKFLOW-QA-TEMPLATES-v2.0.md`. They are the authoritative operating standards and must be present when the skill runs. The Agent Skill supporting inventory is **15 documents** (one `SKILL.md` entry point, ten detailed discipline/practice references, and four reusable templates); together with the three standards, the **runtime payload is 18 files**. The detailed references and templates are retained as supporting resources; they do not override the three governing standards. `PROJECT-HANDOFF-CONTINUITY.md` is a repository continuity record and is not part of the runtime payload.
 
 ## Installation, usage, and validation
 
 - [Installation Guide](INSTALLATION.md) explains how to place the complete package in an Agent Skills-compatible environment without assuming a product-specific directory.
 - [User Guide](USER-GUIDE.md) explains how to brief the agent, work through projects, manage revisions, request evidence, and test the skill in practice.
 - [Validation Report](VALIDATION-REPORT.md) records static checks, outstanding runtime tests, and release criteria.
+- [Project Handoff](PROJECT-HANDOFF-CONTINUITY.md) records continuity, decisions, and next steps so a new contributor or agent can continue without losing context.
 
 ## How to use
 
@@ -85,8 +87,10 @@ Platform-specific packaging or installation instructions may be added as adapter
 - Agent Skill entry point, ten detailed references, and four templates: retained as supporting package resources.
 - User guide: authored and committed.
 - Structural checks: file inventory, relative links, and Agent Skills metadata reviewed.
-- Official Agent Skills format validation: `skills-ref validate` passed locally against the extracted package on 2026-11-28.
-- Remaining validation: host installation, runtime discovery/activation, and practical agent workflow testing.
+- Format validation: `skills-ref validate` v0.0.1 passed locally on 2026-11-28 (owner-reported).
+- Claude: ZIP uploaded, status *Added*, skill confirmed active (owner-reported); the ZIP matched all 18 runtime files of `main` at `4c2f045`.
+- Behavioral testing: initial comprehension smoke check only.
+- Not yet done: automatic discovery from the description, real workflow tests across the seven disciplines, other hosts. See [VALIDATION-REPORT.md](VALIDATION-REPORT.md).
 - Release: not yet published.
 
 **Target initial version:** 1.0.0

@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented here.
 
-The project has not made an official 1.0.0 release. Repository-level static review and local `skills-ref validate` have passed. Runtime installation and host-agent workflow testing remain pending.
+The project has not made an official 1.0.0 release. Format validation passed locally and the skill is active in Claude (both owner-reported); workflow testing, other hosts, license, and release remain pending.
 
 ## [Unreleased]
 
@@ -43,11 +43,36 @@ The project has not made an official 1.0.0 release. Repository-level static revi
 - All 15 core documents were fetched back from GitHub after creation.
 - The user guide was fetched back from GitHub and checked for its validation-status note and starter prompt.
 - README links to the user guide and distinguishes outstanding validation from completed static checks.
-- All 14 relative links in `SKILL.md` were checked against repository paths; no broken links were found.
-- `SKILL.md` frontmatter has the required `name` and `description`; the identifier is 32 characters, and the current file is 242 lines (below the 500-line recommendation).
+- All 17 relative links in `SKILL.md` were checked against repository paths; no broken links were found.
+- `SKILL.md` frontmatter has the required `name` and `description`; the identifier is 32 characters, and the current file is 252 lines (below the 500-line recommendation).
 - Main skill activation guidance and examples were expanded.
-- Repository-level static review and local `skills-ref validate` v0.0.1 on Windows x64 passed on 2026-11-28 against the extracted package.
-- Runtime installation and real-agent workflow testing have not yet been performed; the project remains unreleased.
+- Repository-level static review and local `skills-ref validate` v0.0.1 on Windows x64 passed on 2026-11-28 against the extracted package (owner-reported).
+- The skill was uploaded to Claude and confirmed active (owner-reported). Real-agent workflow testing has not yet been performed; the project remains unreleased.
+
+## [2026-11-29] — Consistency revisions after audit
+
+### Changed
+- Defined the runtime payload as 18 files (`SKILL.md`, three v2.0 standards, ten references, four templates); the supporting Agent Skill inventory remains 15 documents.
+- Updated INSTALLATION, README, VALIDATION-REPORT, USER-GUIDE, and PROJECT-DECISIONS so validation, Claude upload/activation, and testing status are consistent and no longer stale.
+- Added a documented mapping from the templates' `Not run` to the v2.0 standard's `Not tested`; added overall-result and defect priority/workaround fields to the QA checklist; added acceptance-criteria and commit-reviewed fields to the handoff template.
+- Tightened secret-handling wording in `web-app-development.md` and `project-continuity.md` to match `SPECIALIST-REFERENCE-GUIDE-v2.0.md`.
+- Added playtest-evidence and learning-effectiveness wording to the game and interactive-learning references.
+- Expanded USER-GUIDE §11 test scenarios with pass criteria and four additional disciplines.
+- Replaced a personal local path in the handoff record with a placeholder.
+- `CORE-SKILL-v2.0.md`, `SPECIALIST-REFERENCE-GUIDE-v2.0.md`, `WORKFLOW-QA-TEMPLATES-v2.0.md`, and `SKILL.md` were not changed.
+
+## [2026-11-28] — Validation, Claude activation, and handoff
+
+### Added
+- Added `PROJECT-HANDOFF-CONTINUITY.md` for cross-session and cross-agent continuity.
+
+### Validation
+- `skills-ref validate` v0.0.1 passed locally on Windows x64 (owner-reported; output `Valid skill`).
+- The owner uploaded the package ZIP to Claude, saw status *Added*, and confirmed the skill active (owner-reported).
+- An initial comprehension smoke check was performed; it is not workflow testing.
+
+### Changed
+- Updated README, CHANGELOG, USER-GUIDE, and VALIDATION-REPORT status wording.
 
 ## [2026-11-27] — Studio standards v2.0 adoption
 
@@ -62,8 +87,10 @@ The project has not made an official 1.0.0 release. Repository-level static revi
 
 ### Validation
 - The three new files were created successfully on the `main` branch.
-- Repository read-back confirmed all three v2.0 documents match their uploaded source files exactly.\n- All 17 relative Markdown links in `SKILL.md` resolve successfully; Agent Skills frontmatter remains present with the required `name` and `description`.\n- README, project decisions, changelog, and validation report were updated to identify the three governing standards and preserve the supporting references/templates.
-- Official `skills-ref validate` passed locally on 2026-11-28; host installation and runtime workflow tests remain outstanding. This adoption is not an official product release.
+- Repository read-back confirmed all three v2.0 documents match their uploaded source files exactly.
+- All 17 relative Markdown links in `SKILL.md` resolve successfully; Agent Skills frontmatter remains present with the required `name` and `description`.
+- README, project decisions, changelog, and validation report were updated to identify the three governing standards and preserve the supporting references/templates.
+- This adoption is not an official product release.
 
 ## Versioning policy
 

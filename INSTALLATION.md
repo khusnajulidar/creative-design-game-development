@@ -2,14 +2,22 @@
 
 ## Package contents
 
-This repository is an Agent Skills-style package. Keep the following structure intact:
+This repository is an Agent Skills-style package. Keep the following structure intact.
 
-- SKILL.md — required entry point and operating instructions.
-- references/ — specialist guidance loaded when relevant.
-- templates/ — reusable project documents.
-- README.md, PROJECT-DECISIONS.md, and CHANGELOG.md — repository documentation and governance.
+**Runtime payload (18 files; required when the skill runs):**
 
-Do not copy only SKILL.md: its relative links depend on the supporting folders being present.
+- `SKILL.md` — required entry point and operating instructions.
+- `CORE-SKILL-v2.0.md`, `SPECIALIST-REFERENCE-GUIDE-v2.0.md`, `WORKFLOW-QA-TEMPLATES-v2.0.md` — the three authoritative Studio standards (v2.0). `SKILL.md` links to all three.
+- `references/` — ten specialist and practice references loaded when relevant.
+- `templates/` — four reusable project documents.
+
+**Repository documentation (not required at runtime):**
+
+- `README.md`, `CHANGELOG.md`, `PROJECT-DECISIONS.md`, `INSTALLATION.md`, `USER-GUIDE.md`, `VALIDATION-REPORT.md`, and `PROJECT-HANDOFF-CONTINUITY.md`.
+
+The supporting Agent Skill inventory is 15 documents (1 `SKILL.md` + 10 references + 4 templates). The three v2.0 standards are governance documents that must be present alongside them.
+
+Do not copy only `SKILL.md`: its relative links depend on the three standards and both supporting folders being present.
 
 ## 1. Obtain the package
 
@@ -23,13 +31,13 @@ git clone https://github.com/khusnajulidar/creative-design-game-development.git
 
 ### ZIP archive
 
-Download the repository ZIP from GitHub and extract it. Keep the extracted folder named:
+Download the repository ZIP from GitHub and extract it. GitHub names the extracted folder `<repository>-<branch>` (for example `creative-design-game-development-main`). Rename it to:
 
 ```text
 creative-design-game-development
 ```
 
-The folder name must match the name value in the SKILL.md frontmatter for strict Agent Skills implementations.
+The folder name must match the `name` value in the `SKILL.md` frontmatter for strict Agent Skills implementations. Confirm that `SKILL.md` sits directly inside that folder (no extra nesting).
 
 ## 2. Add it to an agent environment
 
@@ -53,6 +61,9 @@ If it does not appear, check the folder nesting first. The expected layout is:
 <skills-location>/
 └── creative-design-game-development/
     ├── SKILL.md
+    ├── CORE-SKILL-v2.0.md
+    ├── SPECIALIST-REFERENCE-GUIDE-v2.0.md
+    ├── WORKFLOW-QA-TEMPLATES-v2.0.md
     ├── references/
     └── templates/
 ```
@@ -85,10 +96,23 @@ Check whether the agent:
 - Preserves existing work when asked to continue a project.
 - Reports tests and limitations honestly.
 
+### Claude (owner-confirmed)
+
+The owner uploaded a ZIP of this package to Claude through the chat's file-upload menu. The ZIP contains one top-level folder, `creative-design-game-development/`, with `SKILL.md` directly inside it. Claude showed status *Added*, and the owner confirmed the skill active. This describes what the owner did in one environment; it is not a universal installation procedure. According to Claude's help center, custom skills are managed under **Customize > Skills** (upload through **+ > Create skill > Upload a skill**; the ZIP must have the skill folder as its root, and the folder name must match the skill name). Uploading to Claude does not by itself prove automatic discovery or workflow quality; see [VALIDATION-REPORT.md](VALIDATION-REPORT.md).
+
 ## 5. Product-specific notes
 
 This repository follows the open Agent Skills package convention, but individual products may differ in discovery, loading, permissions, and supported features. The package does not grant the agent access to GitHub, local files, design software, deployment systems, or other external tools by itself. Those capabilities depend on the host environment and the user's connected tools and permissions.
 
-## Current validation caveat
+## Current validation status
 
-The repository structure and SKILL.md metadata have been statically reviewed. Runtime installation, automatic discovery, and real-agent workflow tests have **not** yet been completed for a specific AI product. Do not treat the package as product-tested until those checks are performed.
+**Status as of 2026-11-29.**
+
+- **Format validation:** `skills-ref validate` v0.0.1 (Windows x64) passed locally on 2026-11-28 (owner-reported; the validated snapshot hash is not yet recorded).
+- **Claude upload and activation:** the owner uploaded a ZIP to Claude, saw status *Added*, and confirmed the skill active. The uploaded ZIP matched all 18 runtime files of `main` at `4c2f045`; it has not been compared with later commits.
+- **Behavioral testing:** initial comprehension smoke check only. This is not workflow testing.
+- **Not yet done:** automatic discovery from the description, real workflow tests across the seven disciplines, other hosts, repository license, official release.
+
+Details: [VALIDATION-REPORT.md](VALIDATION-REPORT.md).
+
+Do not treat the package as workflow-tested until the checks listed under *Not yet done* are performed.
