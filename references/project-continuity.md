@@ -49,7 +49,7 @@ Use Git or an equivalent system for source and documentation where suitable:
 - Make focused, descriptive commits.
 - Preserve stable checkpoints before risky changes.
 - Use branches for parallel or experimental work where helpful.
-- Keep secrets, credentials, and private data out of public repositories.
+- Never commit secrets, credentials, or private data to any repository, public or private.
 - Review diffs before committing.
 - Tag releases only when release criteria are met.
 

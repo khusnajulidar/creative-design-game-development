@@ -92,6 +92,8 @@ Test:
 
 Balance through observed play and recorded results rather than intuition alone. Track difficulty, completion, failure points, and feedback where data collection is appropriate and privacy-respecting.
 
+Do not describe a game as "balanced" without recorded playtest results; state who played, what was observed, and what remains untested.
+
 ## 12. Continuity and delivery
 
 Maintain a game design document or concise equivalent, mechanics and content specifications, level/progression map, asset inventory, technical architecture, known issues, QA record, build instructions, and handoff notes.

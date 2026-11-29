@@ -52,7 +52,7 @@ Run linting, type checks, builds, and tests when available. Record commands, env
 
 Reproduce defects, inspect evidence, identify root causes, and make focused fixes. Avoid unrelated refactoring during a targeted correction. Preserve existing behavior unless change is intentional. Review affected dependencies and perform regression checks after modifications.
 
-Use source control, meaningful commits, branches or tags as appropriate, and safe rollback practices. Keep secrets and generated artifacts out of version control unless explicitly required and safe.
+Use source control, meaningful commits, branches or tags as appropriate, and safe rollback practices. Never commit secrets or credentials to version control. Keep generated artifacts out of version control unless explicitly required and safe.
 
 ## 9. Deployment and maintenance
 

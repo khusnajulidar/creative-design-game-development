@@ -107,6 +107,8 @@ Use explicit statuses:
 - **Not run:** no test was performed.
 - **Not applicable:** criterion does not apply, with rationale where useful.
 
+In the supporting templates, **Not run** is equivalent to **Not tested** in the Studio v2.0 workflow standard.
+
 A successful local check is not proof of production deployment or universal compatibility.
 
 ## 8. Integrity of claims

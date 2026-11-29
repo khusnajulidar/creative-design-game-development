@@ -21,6 +21,8 @@
 - **Not run:** not tested.
 - **N/A:** not applicable; explain why.
 
+> **Mapping to Studio standard v2.0:** in this template, **Not run** means **Not tested** as defined in `WORKFLOW-QA-TEMPLATES-v2.0.md`. For a formal test-case table (Test ID, Requirement ID, Preconditions, Steps, Expected, Actual, Status, Evidence, Environment) and for defect priority, frequency, and workaround, follow §4 and §5 of that standard.
+
 ## 3. Requirements and content
 
 - [ ] All required deliverables and features are present.
@@ -102,9 +104,9 @@
 
 ## 10. Defect register
 
-| ID | Severity | Steps / description | Expected vs actual | Evidence | Status / retest |
-|---|---|---|---|---|---|
-| BUG-01 | Critical / High / Medium / Low | | | | |
+| ID | Severity | Priority / workaround | Steps / description | Expected vs actual | Evidence | Status / retest |
+|---|---|---|---|---|---|---|
+| BUG-01 | Critical / High / Medium / Low | | | | | |
 
 ## 11. Regression and retest
 
@@ -121,6 +123,7 @@
 - **Not run:**
 - **Open critical/high defects:**
 - **Known limitations / residual risks:**
+- **Overall result:** Pass / Pass with issues / Fail / Not tested
 - **Recommended action:** Release candidate / Fix required / Further review
 
 ## 13. Sign-off

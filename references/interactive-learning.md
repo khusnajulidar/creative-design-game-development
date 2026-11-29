@@ -52,6 +52,8 @@ Define assessment rules before production:
 
 Ensure scoring and rewards do not misrepresent actual learning. Distinguish practice completion from demonstrated mastery.
 
+Do not claim learning effectiveness without data. Separate content accuracy review, usability testing, and learning-outcome evidence.
+
 ## 7. Motivation and progression
 
 Use meaningful goals, visible progress, appropriate challenge, encouragement, and rewards that reinforce effort or learning. Avoid manipulative pressure, unnecessary timers, punitive loss, or reward structures that encourage random guessing. Make unlock criteria understandable and achievable.
