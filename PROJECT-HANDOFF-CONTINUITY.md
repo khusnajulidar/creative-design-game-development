@@ -2,11 +2,11 @@
 
 > **Purpose:** This document is the handoff entry point for any AI agent, collaborator, or future session continuing the Creative Design & Game Development Studio project.
 >
-> **Record status:** Initial handoff record — created 2026-11-28  
+> **Record status:** Initial handoff record — created 2026-11-28; updated 2026-11-29 after the supporting-document audit  
 > **Repository:** `khusnajulidar/creative-design-game-development`  
 > **Primary branch:** `main`  
 > **Project release status:** Unreleased  
-> **Important:** This record summarizes the known state at the date above. Always inspect the live repository and verify current platform/tool state before acting.
+> **Important:** This record summarizes the known state at the dates above. Always inspect the live repository and verify current platform/tool state before acting.
 
 ---
 
@@ -19,7 +19,7 @@ You are continuing an existing project. Do not treat it as a blank-slate task.
 3. Read `SKILL.md` and then the three governing Studio standards listed in Section 2.
 4. Respect the authority hierarchy and approved decisions in those documents.
 5. Do not modify the three governing v2.0 standards unless the user explicitly authorizes that specific change.
-6. Continue the open audit and documentation reconciliation described in Section 7. Do not silently mark unresolved items complete.
+6. Review the audit record in Section 7 (completed 2026-11-29 except the deferred item) and continue from Section 10. Do not silently mark unresolved items complete.
 7. Before editing files, identify the exact files, proposed changes, risks, and acceptance checks. Prefer focused, reviewable changes.
 8. After changes, verify the actual GitHub contents and record the commit SHA, tests run, results, and remaining work.
 9. Never claim installation, integration, testing, verification, or release unless supported by direct evidence.
@@ -128,6 +128,7 @@ Always check the live tree; this map is a guide, not proof that every path is pr
 | Claude upload | Completed | User reported uploading the skill ZIP; Claude displayed the skill as Added |
 | Claude activation | Completed | User confirmed the skill was active |
 | Initial Claude comprehension check | Performed | Claude summarized scope, workflow, QA, continuity, references, and templates; this is an initial smoke check, not comprehensive workflow validation |
+| ZIP vs `main` parity (checked 2026-11-29) | Partial | The ZIP uploaded to Claude matched all 18 runtime files of `main` at `4c2f045`; it differed in README, CHANGELOG, USER-GUIDE, and VALIDATION-REPORT, and did not include this handoff file. Not compared with later commits |
 | GitHub source | Present | Repository `khusnajulidar/creative-design-game-development`, branch `main` |
 
 ### Validation command used by the user
@@ -135,7 +136,7 @@ Always check the live tree; this map is a guide, not proof that every path is pr
 On Windows CMD:
 
 ```cmd
-"%USERPROFILE%\\Downloads\\skills-ref_windows_amd64\\skills-ref.exe" validate "C:\\Users\\Khusna Julidar\\Downloads\\creative-design-game-development-main\\creative-design-game-development"
+"%USERPROFILE%\\Downloads\\skills-ref_windows_amd64\\skills-ref.exe" validate "<USER_DOWNLOADS_PATH>\\creative-design-game-development-main\\creative-design-game-development"
 ```
 
 The successful output confirms package-format validation for the local extracted directory tested. It does **not** prove every host integration or practical production workflow works.
@@ -154,21 +155,21 @@ This is a historical checkpoint only. The next agent must inspect the current br
 
 Do not describe the project as fully tested, fully verified, or released.
 
-1. **Supporting-document audit and reconciliation:** in progress. Several documents still contain stale statements about host installation and validation.
-2. **Exact ZIP-to-GitHub parity:** not established. A local ZIP was created and uploaded to Claude, but its exact contents have not yet been compared file-by-file against the current GitHub `main` revision. The archive may predate the latest repository commit.
+1. **Supporting-document audit and reconciliation:** completed on 2026-11-29 for findings 1–16 (see §12 and CHANGELOG `[2026-11-29]`). Finding 17 (TTS example, trigger description) is deferred until workflow tests show a problem.
+2. **Exact ZIP-to-GitHub parity:** partially established. The ZIP uploaded to Claude matched all 18 runtime files of `main` at `4c2f045` (checked 2026-11-29). A new ZIP must be built from the revised `main`, compared (file list and hashes), validated with `skills-ref`, and re-uploaded.
 3. **Claude practical workflow testing:** only an initial skill comprehension/smoke check is confirmed. Representative end-to-end tasks have not yet been systematically tested.
 4. **Other AI hosts:** no installation or workflow validation is established for ChatGPT, Codex, or other agents.
 5. **Release readiness:** no official 1.0.0 package release or release tag has been confirmed.
 
 The earlier overall progress estimate of approximately 70% was a planning estimate, not a measured metric and not a claim that 70% of all work is already committed to GitHub.
 
-## 7. Current active work — continue here
+## 7. Audit record (completed 2026-11-29; finding 17 deferred)
 
 The user approved this direction:
 
 > Audit version differences first, then prepare targeted revisions without changing the three main v2.0 standards.
 
-The user also approved the direction to improve supporting documentation based on an earlier audit containing 11 findings.
+The user also approved the direction to improve supporting documentation based on an earlier audit containing 11 findings. The sections below record what was audited. The revisions were applied on 2026-11-29; the current next action is in Section 10.
 
 ### Priority audit findings
 
@@ -181,10 +182,10 @@ The user also approved the direction to improve supporting documentation based o
 - Distinguish a local format-validation pass, a host upload/activation confirmation, an initial smoke check, and comprehensive practical workflow testing.
 - Clarify the package version/release state versus the Studio standards version v2.0.
 - Audit operational templates against `WORKFLOW-QA-TEMPLATES-v2.0.md` and preserve useful detail without creating conflicting sources of truth.
-- Review QA status terminology for consistency; do not erase meaningful distinctions such as an individual test marked `Not run` versus an overall task marked `Not tested`.
+- Review QA status terminology for consistency. v2.0 uses "Not tested" for both an individual test case and an overall result; the supporting templates use "Not run". Keep a documented mapping (`Not run` = `Not tested`) instead of introducing a conflicting definition.
 
 **Low priority / verify before changing**
-- Check the changelog for the embedded literal `\\n` formatting issue in the older v2.0 entry.
+- (Resolved 2026-11-29) The literal `\\n` in the older v2.0 changelog entry was removed.
 - Reconcile stale line counts and relative-link counts in documentation.
 - Review the optional TTS example for relevance; do not prioritize it over status and governance corrections.
 - A possible trigger conflict was previously raised as a hypothesis. Test behavior before changing trigger wording; do not treat the hypothesis as a confirmed defect.
@@ -255,9 +256,9 @@ Never convert a plan into a completed status merely because the work is document
 
 ## 10. Next actions in order
 
-1. Complete the supporting-document audit and resolve the current version/status discrepancies.
-2. Present exact proposed revisions to the user; protect the three governing standards.
-3. After approval, apply focused updates to supporting docs and fetch them back for read-back verification.
+1. ~~Complete the supporting-document audit and resolve the current version/status discrepancies.~~ Done 2026-11-29 (finding 17 deferred).
+2. ~~Present exact proposed revisions to the user; protect the three governing standards.~~ Done 2026-11-29.
+3. ~~After approval, apply focused updates to supporting docs and fetch them back for read-back verification.~~ Done 2026-11-29 (see §12).
 4. Rebuild a fresh ZIP from the reconciled GitHub source, preserving the correct root folder structure.
 5. Compare the ZIP contents with the GitHub source (file list and hashes) and record the result.
 6. Re-upload the fresh ZIP to Claude if needed, confirm activation, and run representative practical tasks.
@@ -288,6 +289,7 @@ Until then, keep the project marked **Unreleased**.
 | Date | Update | Evidence |
 |---|---|---|
 | 2026-11-28 | Initial handoff and continuity record created | Current conversation decisions, user-reported Windows validator result, user-confirmed Claude upload/activation, and GitHub repository inspection |
-| — | Next update pending | Complete the supporting-document audit and record the resulting commit and checks |
+| 2026-11-29 | Audit completed (17 findings; finding 17 deferred until tests show a problem) and revisions applied per owner-approved decisions A–D | Commits `fa18a53`, `b98d41a`, `3721d4c`, `e598a38`, and the commit that added this row; 13 of the 14 changed files were read back from GitHub and matched the prepared text byte for byte (the remaining differences were a trailing newline and one reordered sentence, the latter restored in this commit); 29 relative links checked, none broken; `CORE-SKILL-v2.0.md`, `SPECIALIST-REFERENCE-GUIDE-v2.0.md`, `WORKFLOW-QA-TEMPLATES-v2.0.md`, and `SKILL.md` unchanged |
+| — | Next update pending | Build the final ZIP from `main`, compare file list and hashes, record the validated snapshot hash, re-upload to Claude, run USER-GUIDE §11 tests, and record results |
 
 **End of handoff record.**

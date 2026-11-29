@@ -204,4 +204,4 @@ Salin dan sesuaikan prompt berikut setelah skill dimuat:
 
 ---
 
-**Prinsip penggunaan terbaik:** berikan konteks dan referensi yang jelas, tetapkan batas perubahan, minta hasil nyata, dan selalu minta bukti pengujian. Skill ini akan paling bermanfaat ketika dipakai sebagai mitra kerja kreatif dan teknis yang menjaga kesinambungan serta kualitas proyek, bukan sekadar generator ide.
+**Prinsip penggunaan terbaik:** berikan konteks dan referensi yang jelas, tetapkan batas perubahan, minta hasil nyata, dan selalu minta bukti pengujian. Skill ini akan paling bermanfaat ketika dipakai sebagai mitra kerja kreatif dan teknis yang menjaga kualitas serta kesinambungan proyek, bukan sekadar generator ide.
