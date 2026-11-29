@@ -10,6 +10,7 @@
 - **Branch / version / commit:**
 - **Handoff date:**
 - **From / to:**
+- **Latest commit reviewed / changes since the previous session:**
 
 ## 2. Project overview
 
@@ -18,6 +19,7 @@
 - **Scope:**
 - **Current phase:**
 - **Expected final deliverables:**
+- **Acceptance criteria and their status:** (see `WORKFLOW-QA-TEMPLATES-v2.0.md` §12 for the full handoff structure)
 
 ## 3. Current verified state
 
