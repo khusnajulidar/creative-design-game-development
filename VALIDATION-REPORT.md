@@ -3,7 +3,7 @@
 **Package:** Creative Design & Game Development Studio  
 **Repository:** https://github.com/khusnajulidar/creative-design-game-development  
 **Branch reviewed:** main  
-**Review date:** 2026-11-29 (repository audit at `main` `4c2f045`); format validation run by the owner on 2026-11-28  
+**Review date:** 2026-11-29 (repository audit at `main` `4c2f045`); format validation run by the owner on 2026-11-28 and again on 2026-11-29 (final runtime ZIP)  
 **Status:** Three governing Studio standards v2.0 committed; format validation passed locally and the skill is uploaded and active in Claude (both owner-reported); workflow testing, other hosts, license, and release remain pending.
 
 ## 1. Package inventory
@@ -35,7 +35,7 @@ The Agent Skill supporting inventory is 15 documents (1 + 10 + 4). The three v2.
 | Referenced files exist | Pass | All 17 targets retrieved |
 | Upload and activation in Claude | Confirmed by owner | Owner-reported: status *Added*, skill active |
 | Automatic discovery from the description | Not tested | No test of whether the description triggers the skill unprompted |
-| Official `skills-ref validate` command | Pass (owner-reported) | `skills-ref` v0.0.1 on Windows x64, 2026-11-28; local extracted package; output: `Valid skill`. Validated snapshot hash: not yet recorded; record it when the final ZIP is validated |
+| Official `skills-ref validate` command | Pass (owner-reported, run twice) | 2026-11-28: `skills-ref` v0.0.1 on Windows x64, earlier extracted package (snapshot hash not recorded). 2026-11-29: same executable path, run on the folder extracted from the 18-file runtime ZIP built from `main` `915d018` (ZIP SHA-256 `1f7b2b583127fa18328ab00e48258409981cf932ef317c200470f0d71d036261`); output: `Valid skill: D:\Download\creative-design-game-development`. The version was not re-displayed in the 2026-11-29 output, and the extracted folder was not hash-compared with the ZIP |
 
 The static checks and local reference-validator result support Agent Skills format conformance for the extracted package. This does not establish automatic discovery or compatibility with every host.
 
@@ -45,8 +45,8 @@ Keep these three levels separate. This table is the single reference for status;
 
 | Level | Status | Source | Not yet proven |
 |---|---|---|---|
-| Format validation | Passed locally, 2026-11-28 | Owner-reported `skills-ref` v0.0.1 | Hash of the validated snapshot |
-| Claude upload and activation | Added; active | Owner-reported. The uploaded ZIP matched all 18 runtime files of `main` at `4c2f045` (checked 2026-11-29); it differed in four status documents and did not include the handoff file | Parity with later commits; automatic discovery |
+| Format validation | Passed locally, 2026-11-28 and 2026-11-29 (final runtime ZIP) | Owner-reported `skills-ref` output | Hash comparison of the extracted folder with the ZIP; other validator versions |
+| Claude upload and activation | Added; active | Owner-reported. The uploaded ZIP matched all 18 runtime files of `main` at `4c2f045` (checked 2026-11-29); it differed in four status documents and did not include the handoff file | The ZIP built from `main` `915d018` (18 runtime files) has not yet been uploaded to Claude; parity of the uploaded copy with later commits; automatic discovery |
 | Behavioral testing | Initial comprehension smoke check only | PROJECT-HANDOFF-CONTINUITY.md §5 | Workflow tests across the seven disciplines; other hosts |
 
 ## 3. Content and consistency checks

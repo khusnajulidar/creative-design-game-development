@@ -51,6 +51,9 @@ The project has not made an official 1.0.0 release. Format validation passed loc
 
 ## [2026-11-29] — Consistency revisions after audit
 
+### Validation
+- Built an 18-file runtime ZIP from `main` `915d018` (SHA-256 `1f7b2b583127fa18328ab00e48258409981cf932ef317c200470f0d71d036261`; ZIP contents compared with `main` file by file; 17 relative links in `SKILL.md` resolve). The owner ran `skills-ref validate` on the extracted folder: `Valid skill` (owner-reported). The ZIP has not yet been uploaded to Claude.
+
 ### Changed
 - Defined the runtime payload as 18 files (`SKILL.md`, three v2.0 standards, ten references, four templates); the supporting Agent Skill inventory remains 15 documents.
 - Updated INSTALLATION, README, VALIDATION-REPORT, USER-GUIDE, and PROJECT-DECISIONS so validation, Claude upload/activation, and testing status are consistent and no longer stale.
