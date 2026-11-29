@@ -124,4 +124,16 @@ The user approved comprehensive v2.0 revisions to the three governing Studio doc
 
 The existing `SKILL.md` remains the Agent Skills activation/entry point and must direct the agent to these three documents. The ten detailed files in `references/` and four files in `templates/` remain available as supporting resources. They are not discarded; where they overlap, the governing v2.0 standards take precedence. Preserve specialist detail that remains compatible.
 
-This adoption changes the governing documentation baseline, not the release status of the Agent Skill package. The repository remains unreleased until its outstanding format validation, host installation, and runtime workflow tests are completed.
+This adoption changes the governing documentation baseline, not the release status of the Agent Skill package. The repository remains unreleased until its practical workflow tests, host-compatibility checks beyond Claude, and release approval are completed. Local format validation and Claude upload/activation have been reported by the owner.
+
+
+## Decisions — 2026-11-28 / 2026-11-29
+
+1. **Protected standards (owner instruction, 2026-11-28).** `CORE-SKILL-v2.0.md`, `SPECIALIST-REFERENCE-GUIDE-v2.0.md`, and `WORKFLOW-QA-TEMPLATES-v2.0.md` must not be modified without explicit owner approval.
+2. **Audit before revision (2026-11-28).** Supporting documents are audited, and revisions are shown per file for approval before any edit or commit.
+3. **Version distinction.** Studio standards v2.0 are distinct from the Agent Skill package target version 1.0.0, which remains unreleased.
+4. **Runtime payload (approved 2026-11-29).** The runtime payload is 18 files: `SKILL.md`, the three v2.0 standards, ten references, and four templates. The supporting Agent Skill inventory remains 15 documents; the three standards are governance documents that must be present when the skill runs.
+5. **Handoff record (approved 2026-11-29).** `PROJECT-HANDOFF-CONTINUITY.md` stays in the repository, is linked from the README, and is not part of the runtime payload.
+6. **Privacy of local paths (approved 2026-11-29).** Public documents use placeholders such as `<USER_DOWNLOADS_PATH>` instead of personal local paths.
+7. **QA terminology (approved 2026-11-29).** `Not run` in the supporting templates maps to `Not tested` in the v2.0 workflow standard; no conflicting status definition is introduced.
+8. **Claude procedure.** Only steps the owner actually performed and confirmed are documented; no universal installation process is assumed.

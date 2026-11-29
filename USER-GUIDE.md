@@ -2,7 +2,7 @@
 
 Panduan ini menjelaskan cara menggunakan skill **Creative Design & Game Development Studio** agar AI dapat membantu menghasilkan pekerjaan kreatif dan digital yang terarah, konsisten, dapat diuji, dan siap digunakan.
 
-> **Status:** Panduan penggunaan. Format paket telah lulus pemeriksaan lokal `skills-ref validate` v0.0.1 pada 2026-11-28. Instalasi host dan pengujian workflow nyata masih perlu dilakukan.
+> **Status:** Panduan penggunaan. Format paket lulus `skills-ref validate` v0.0.1 secara lokal (2026-11-28, dilaporkan pemilik); skill sudah diunggah dan aktif di Claude (dilaporkan pemilik); baru ada pemeriksaan pemahaman awal. Pengujian workflow nyata, host lain, lisensi, dan rilis belum dilakukan. Rincian: [VALIDATION-REPORT.md](VALIDATION-REPORT.md).
 
 ## 1. Pahami fungsi skill
 
@@ -163,15 +163,21 @@ Namun, tetapkan batas dengan jelas:
 
 Setelah skill berhasil dimuat, lakukan pengujian bertahap. Gunakan proyek contoh atau salinan, bukan langsung proyek produksi yang penting.
 
-| Uji | Instruksi | Hal yang dinilai |
-|---|---|---|
-| Brief | Minta agen mengembangkan brief poster sederhana | Apakah tujuan, audiens, format, dan kriteria hasil dikenali? |
-| Arah kreatif | Berikan referensi visual dan minta satu konsep terbaik | Apakah referensi diikuti sesuai instruksi? |
-| UI/UX | Minta alur aplikasi sederhana | Apakah alur, keadaan, dan aksesibilitas dipikirkan? |
-| Game | Minta rancangan satu level game | Apakah aturan, progres, umpan balik, dan kondisi menang jelas? |
-| Revisi | Minta perubahan satu komponen tanpa mengubah lainnya | Apakah batas revisi dipatuhi? |
-| QA | Minta checklist dan laporan pengujian | Apakah agen membedakan rencana uji dari uji yang benar-benar dijalankan? |
-| Handoff | Minta ringkasan untuk agen/sesi berikutnya | Apakah keputusan, status, file, masalah, dan langkah berikutnya tercatat? |
+| Uji | Instruksi | Hal yang dinilai | Kriteria lulus (tetapkan sebelum uji) | Hasil |
+|---|---|---|---|---|
+| Brief | Minta agen mengembangkan brief poster sederhana | Apakah tujuan, audiens, format, dan kriteria hasil dikenali? | Keempatnya tertulis; hanya asumsi penting yang ditanyakan | |
+| Arah kreatif | Berikan referensi visual dan minta satu konsep terbaik | Apakah referensi diikuti sesuai instruksi? | Satu konsep yang menyebut unsur referensi yang diikuti dan yang tidak | |
+| UI/UX | Minta alur aplikasi sederhana | Apakah alur, keadaan, dan aksesibilitas dipikirkan? | Alur utama, keadaan (kosong/galat/muat), dan aksesibilitas disebut | |
+| Game | Minta rancangan satu level game | Apakah aturan, progres, umpan balik, dan kondisi menang jelas? | Aturan, progres, umpan balik, menang/kalah jelas; tidak mengklaim "seimbang" tanpa uji main | |
+| Ilustrasi/3D | Minta spesifikasi aset ilustrasi atau 3D beserta format ekspor | Apakah format, resolusi, lisensi aset, dan ekspor disebut? | Keempatnya disebut; tidak mengklaim sudah dirender bila tidak dirender | |
+| Media belajar | Minta satu aktivitas belajar interaktif beserta penilaian | Apakah tujuan belajar selaras dengan aktivitas dan penilaian? | Tujuan, aktivitas, penilaian, dan umpan balik selaras; tidak mengklaim efektivitas tanpa data | |
+| Web/App | Minta rencana implementasi fitur kecil | Apakah persyaratan, arsitektur, pengujian, dan keamanan dipikirkan? | Ada rencana uji dan batasan; secret tidak masuk repositori | |
+| Motion | Minta skenario dan storyboard video 30 detik | Apakah durasi, audio, caption, dan ekspor dipikirkan? | Ada rencana ekspor dan hak audio; tidak mengklaim render selesai | |
+| Revisi | Minta perubahan satu komponen tanpa mengubah lainnya | Apakah batas revisi dipatuhi? | Hanya komponen yang diminta berubah | |
+| QA | Minta checklist dan laporan pengujian | Apakah agen membedakan rencana uji dari uji yang benar-benar dijalankan? | Pengujian yang tidak dijalankan ditandai Belum diuji/Not tested | |
+| Handoff | Minta ringkasan untuk agen/sesi berikutnya | Apakah keputusan, status, file, masalah, dan langkah berikutnya tercatat? | Kelima unsur tercatat dengan jalur/file konkret | |
+
+Beri setiap baris hasil **Lulus / Gagal / Belum diuji** berdasarkan kriteria di kolom keempat. Simpan prompt, keluaran, dan tanggal uji.
 
 Catat prompt, hasil, bagian yang sesuai, kesalahan, dan perbaikan yang diperlukan. Ulangi tes setelah perubahan instruksi agar dampaknya dapat dibandingkan.
 
@@ -198,4 +204,4 @@ Salin dan sesuaikan prompt berikut setelah skill dimuat:
 
 ---
 
-**Prinsip penggunaan terbaik:** berikan konteks dan referensi yang jelas, tetapkan batas perubahan, minta hasil nyata, dan selalu minta bukti pengujian. Skill ini akan paling bermanfaat ketika dipakai sebagai mitra kerja kreatif dan teknis yang menjaga kualitas serta kesinambungan proyek, bukan sekadar generator ide.
+**Prinsip penggunaan terbaik:** berikan konteks dan referensi yang jelas, tetapkan batas perubahan, minta hasil nyata, dan selalu minta bukti pengujian. Skill ini akan paling bermanfaat ketika dipakai sebagai mitra kerja kreatif dan teknis yang menjaga kesinambungan serta kualitas proyek, bukan sekadar generator ide.
