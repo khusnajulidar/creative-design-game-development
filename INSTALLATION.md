@@ -106,13 +106,13 @@ This repository follows the open Agent Skills package convention, but individual
 
 ## Current validation status
 
-**Status as of 2026-11-29.**
+**Status as of 2026-12-01.**
 
-- **Format validation:** `skills-ref validate` v0.0.1 (Windows x64) passed locally on 2026-11-28 (owner-reported; the validated snapshot hash is not yet recorded).
-- **Claude upload and activation:** the owner uploaded a ZIP to Claude, saw status *Added*, and confirmed the skill active. The uploaded ZIP matched all 18 runtime files of `main` at `4c2f045`; it has not been compared with later commits.
-- **Behavioral testing:** initial comprehension smoke check only. This is not workflow testing.
-- **Not yet done:** automatic discovery from the description, real workflow tests across the seven disciplines, other hosts, repository license, official release.
+- **Format validation:** `skills-ref validate` v0.0.1 (Windows x64) passed locally on 2026-11-28 and again on 2026-11-29 for the folder extracted from the final 18-file runtime ZIP (owner-reported; ZIP SHA-256 recorded in [VALIDATION-REPORT.md](VALIDATION-REPORT.md)).
+- **Claude upload and activation:** the owner uploaded a ZIP to Claude, saw status *Added*, and confirmed the skill active. The copy active in the account was checked on 2026-12-01: 18 files, all identical to the runtime files of `main` at `6830d0e`.
+- **Behavioral testing:** 5 of 11 scenarios in the user guide §11 were run once each and passed (two with notes), when the skill was named in the prompt. Without naming it, no clear influence was seen. Mention the skill by name (or select it with "/" if your interface offers that).
+- **Not yet done:** automatic discovery from the description, the six remaining scenarios, other hosts, repository license, official release.
 
 Details: [VALIDATION-REPORT.md](VALIDATION-REPORT.md).
 
-Do not treat the package as workflow-tested until the checks listed under *Not yet done* are performed.
+Treat the package as partly workflow-tested only; the checks listed under *Not yet done* are still open.

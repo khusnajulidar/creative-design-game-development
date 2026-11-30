@@ -87,10 +87,10 @@ Platform-specific packaging or installation instructions may be added as adapter
 - Agent Skill entry point, ten detailed references, and four templates: retained as supporting package resources.
 - User guide: authored and committed.
 - Structural checks: file inventory, relative links, and Agent Skills metadata reviewed.
-- Format validation: `skills-ref validate` v0.0.1 passed locally on 2026-11-28 (owner-reported).
-- Claude: ZIP uploaded, status *Added*, skill confirmed active (owner-reported); the ZIP matched all 18 runtime files of `main` at `4c2f045`.
-- Behavioral testing: initial comprehension smoke check only.
-- Not yet done: automatic discovery from the description, real workflow tests across the seven disciplines, other hosts. See [VALIDATION-REPORT.md](VALIDATION-REPORT.md).
+- Format validation: `skills-ref validate` v0.0.1 passed locally on 2026-11-28 and on the final runtime ZIP on 2026-11-29 (owner-reported).
+- Claude: ZIP uploaded, status *Added*, skill confirmed active (owner-reported); the active copy matched all 18 runtime files of `main` at `6830d0e` (checked 2026-12-01).
+- Behavioral testing: 5 of 11 scenarios run once each and passed (two with notes) when the skill was named in the prompt; no clear influence when it was not named.
+- Not yet done: automatic discovery from the description, six remaining scenarios, other hosts. See [VALIDATION-REPORT.md](VALIDATION-REPORT.md).
 - Release: not yet published.
 
 **Target initial version:** 1.0.0
