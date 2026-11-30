@@ -127,7 +127,7 @@ The existing `SKILL.md` remains the Agent Skills activation/entry point and must
 This adoption changes the governing documentation baseline, not the release status of the Agent Skill package. The repository remains unreleased until its practical workflow tests, host-compatibility checks beyond Claude, and release approval are completed. Local format validation and Claude upload/activation have been reported by the owner.
 
 
-## Decisions — 2026-11-28 / 2026-11-29
+## Decisions — 2026-11-28 to 2026-12-01
 
 1. **Protected standards (owner instruction, 2026-11-28).** `CORE-SKILL-v2.0.md`, `SPECIALIST-REFERENCE-GUIDE-v2.0.md`, and `WORKFLOW-QA-TEMPLATES-v2.0.md` must not be modified without explicit owner approval.
 2. **Audit before revision (2026-11-28).** Supporting documents are audited, and revisions are shown per file for approval before any edit or commit.
@@ -137,3 +137,5 @@ This adoption changes the governing documentation baseline, not the release stat
 6. **Privacy of local paths (approved 2026-11-29).** Public documents use placeholders such as `<USER_DOWNLOADS_PATH>` instead of personal local paths.
 7. **QA terminology (approved 2026-11-29).** `Not run` in the supporting templates maps to `Not tested` in the v2.0 workflow standard; no conflicting status definition is introduced.
 8. **Claude procedure.** Only steps the owner actually performed and confirmed are documented; no universal installation process is assumed.
+9. **Testing evidence (2026-12-01).** Test results are recorded with their source (owner's chat vs. fresh-agent run), single-run limits, and notes. Fresh-agent runs count as supporting evidence only.
+10. **Finding 17 stays deferred (2026-12-01).** The deferral holds: one test without naming the skill showed no influence, which is a reason to watch it, not yet to change the description. Revisit only if repeat tests confirm that the skill is not picked up automatically.

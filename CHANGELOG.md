@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented here.
 
-The project has not made an official 1.0.0 release. Format validation passed locally and the skill is active in Claude (both owner-reported); workflow testing, other hosts, license, and release remain pending.
+The project has not made an official 1.0.0 release. Format validation passed locally and the skill is active in Claude (both owner-reported). Five of eleven workflow scenarios passed when the skill was named; automatic discovery, the other scenarios, other hosts, license, and release remain pending.
 
 ## [Unreleased]
 
@@ -48,6 +48,15 @@ The project has not made an official 1.0.0 release. Format validation passed loc
 - Main skill activation guidance and examples were expanded.
 - Repository-level static review and local `skills-ref validate` v0.0.1 on Windows x64 passed on 2026-11-28 against the extracted package (owner-reported).
 - The skill was uploaded to Claude and confirmed active (owner-reported). Real-agent workflow testing has not yet been performed; the project remains unreleased.
+
+## [2026-12-01] — Behavioral test results and status update
+
+### Validation
+- Checked the copy of the skill active in the owner's Claude account (read from the agent session): 18 files, all identical to the runtime files of `main` at `6830d0e`.
+- Ran five of the eleven USER-GUIDE §11 scenarios (Brief, QA, Handoff in the owner's chats on 2026-11-29/30; Game and Revision by fresh agents on 2026-12-01). All passed; QA and Handoff with notes. One test without naming the skill showed no clear influence, so automatic discovery is not demonstrated. Details: VALIDATION-REPORT, "Behavioral test record".
+
+### Changed
+- Updated README, INSTALLATION, USER-GUIDE (§11 results column), VALIDATION-REPORT, and the handoff record to this status. No runtime file, and none of the three v2.0 standards, was changed. Finding 17 remains deferred.
 
 ## [2026-11-29] — Consistency revisions after audit
 
