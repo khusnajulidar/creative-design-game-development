@@ -130,7 +130,7 @@ Always check the live tree; this map is a guide, not proof that every path is pr
 | Initial Claude comprehension check | Performed | Claude summarized scope, workflow, QA, continuity, references, and templates; this is an initial smoke check, not comprehensive workflow validation |
 | ZIP vs `main` parity (checked 2026-11-29) | Partial | The ZIP uploaded to Claude matched all 18 runtime files of `main` at `4c2f045`; it differed in README, CHANGELOG, USER-GUIDE, and VALIDATION-REPORT, and did not include this handoff file. Not compared with later commits |
 | Claude copy parity (checked 2026-12-01) | Complete for the runtime files | The copy active in the owner's account held 18 files, all identical to the runtime files of `main` at `6830d0e` (observed via the account sync, not the upload screen) |
-| Behavioral tests | Partial | 5 of 11 USER-GUIDE §11 scenarios passed, one run each (Brief, QA, Handoff in the owner's chats; Game and Revision by fresh agents). Test without naming the skill: no clear influence. See VALIDATION-REPORT "Behavioral test record" |
+| Behavioral tests | Single-run coverage complete | All 11 USER-GUIDE §11 scenarios passed once with the skill named (Brief, QA, Handoff in the owner's chats; the other 8 by fresh agents); three with notes. Without naming the skill: no clear influence in the owner's test and 0 of 4 agent runs. See VALIDATION-REPORT "Behavioral test record" |
 | GitHub source | Present | Repository `khusnajulidar/creative-design-game-development`, branch `main` |
 
 ### Validation command used by the user
@@ -157,9 +157,9 @@ This is a historical checkpoint only. The next agent must inspect the current br
 
 Do not describe the project as fully tested, fully verified, or released.
 
-1. **Supporting-document audit and reconciliation:** completed on 2026-11-29 for findings 1–16 (see §12 and CHANGELOG `[2026-11-29]`). Finding 17 (TTS example, trigger description) is deferred until workflow tests show a problem.
+1. **Supporting-document audit and reconciliation:** completed on 2026-11-29 for findings 1–16 (see §12 and CHANGELOG `[2026-11-29]`). Finding 17 (trigger description) is reopened as a proposal: a more explicit description is drafted in VALIDATION-REPORT, not applied, awaiting owner approval.
 2. **Exact ZIP-to-GitHub parity:** established for the runtime files (2026-12-01: the active copy matches `main` at `6830d0e`, 18 of 18). The uploaded ZIP file's own SHA-256 was not compared.
-3. **Claude practical workflow testing:** 5 of 11 scenarios done (single runs). Automatic discovery not demonstrated. Remaining: creative direction, UI/UX, illustration/3D, learning media, web/app, motion; repeat runs of at least the discovery test.
+3. **Claude practical workflow testing:** all 11 scenarios run once (3 in the owner's chats, 8 by fresh agents). Automatic discovery not demonstrated (0 of 4 agent runs; the owner's test showed no clear influence). Remaining: repeat the discovery test and the 8 agent-run scenarios in the owner's own chats.
 4. **Other AI hosts:** no installation or workflow validation is established for ChatGPT, Codex, or other agents.
 5. **Release readiness:** no official 1.0.0 package release or release tag has been confirmed.
 
@@ -263,7 +263,8 @@ Never convert a plan into a completed status merely because the work is document
 3. ~~After approval, apply focused updates to supporting docs and fetch them back for read-back verification.~~ Done 2026-11-29 (see §12).
 4. ~~Rebuild a fresh ZIP from the reconciled GitHub source.~~ Done 2026-11-29.
 5. ~~Compare the ZIP contents with the GitHub source and record the result.~~ Done 2026-11-29 (SHA-256 in VALIDATION-REPORT).
-6. ~~Re-upload the fresh ZIP to Claude and confirm.~~ Active copy verified 2026-12-01. Run the remaining scenarios and repeat the discovery test (owner decision whether to continue).
+6. ~~Re-upload the fresh ZIP to Claude and confirm.~~ Active copy verified 2026-12-01. ~~Run the remaining scenarios.~~ Done once, 2026-12-01. Repeat the discovery test (without naming the skill) in the owner's own chat.
+6a. Owner decision: apply the drafted description revision (VALIDATION-REPORT), then re-validate, rebuild and re-upload the ZIP, and repeat the discovery test. Also owner decisions: repository license; release.
 7. Fix only evidenced defects, then rerun affected tests and regression checks.
 8. Test another target agent/platform only when the user chooses it and access is available.
 9. Prepare release notes and release package only after acceptance criteria are met and the user authorizes release.
@@ -293,6 +294,7 @@ Until then, keep the project marked **Unreleased**.
 | 2026-11-28 | Initial handoff and continuity record created | Current conversation decisions, user-reported Windows validator result, user-confirmed Claude upload/activation, and GitHub repository inspection |
 | 2026-11-29 | Audit completed (17 findings; finding 17 deferred until tests show a problem) and revisions applied per owner-approved decisions A–D | Commits `fa18a53`, `b98d41a`, `3721d4c`, `e598a38`, `0fc5fca`, and the commit that added this row. Read back from GitHub after the pushes: 12 of the 14 changed files matched the prepared text byte for byte; `VALIDATION-REPORT.md` differs only by a trailing newline; this handoff file was checked by diff after its push. One sentence in `USER-GUIDE.md` was accidentally reordered in `e598a38` and restored in `0fc5fca`. 29 relative links checked, none broken. `CORE-SKILL-v2.0.md`, `SPECIALIST-REFERENCE-GUIDE-v2.0.md`, `WORKFLOW-QA-TEMPLATES-v2.0.md`, and `SKILL.md` unchanged |
 | 2026-12-01 | Behavioral test results and status update recorded | Commit that added this row. Active Claude copy compared file by file with the repository (18 of 18 identical); five §11 scenarios run and graded; README, INSTALLATION, USER-GUIDE §11, VALIDATION-REPORT, CHANGELOG, PROJECT-DECISIONS updated. Runtime files and the three v2.0 standards unchanged. Branch `record-validation` created on GitHub at `6830d0e` to satisfy a session hook; it carries no extra content |
-| — | Next update pending | Remaining §11 scenarios and repeat discovery test (if the owner chooses), license decision, release decision |
+| 2026-12-01 | Remaining six §11 scenarios and four discovery runs recorded; finding 17 reopened as a proposal | Commit that added this row. Eight scenarios by fresh agents (installed copy); discovery: 0 of 4 agents invoked the skill (0 tool calls). All graded against USER-GUIDE §11 criteria by the audit agent. Counts and status aligned across README, INSTALLATION, USER-GUIDE, VALIDATION-REPORT, CHANGELOG, PROJECT-DECISIONS. `SKILL.md`, runtime files, and the three v2.0 standards unchanged |
+| — | Next update pending | Owner's own-chat repeat of the discovery test, decision on the description revision, license decision, release decision |
 
 **End of handoff record.**

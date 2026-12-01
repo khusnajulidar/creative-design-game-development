@@ -2,7 +2,7 @@
 
 Panduan ini menjelaskan cara menggunakan skill **Creative Design & Game Development Studio** agar AI dapat membantu menghasilkan pekerjaan kreatif dan digital yang terarah, konsisten, dapat diuji, dan siap digunakan.
 
-> **Status:** Panduan penggunaan. Format paket lulus `skills-ref validate` v0.0.1 secara lokal (2026-11-28, dilaporkan pemilik); skill sudah diunggah dan aktif di Claude (dilaporkan pemilik); lima dari sebelas skenario di §11 sudah dijalankan dan lulus (satu kali jalan tiap skenario, sebagian dengan catatan; lihat hasilnya di bawah dan di VALIDATION-REPORT). Pemicu otomatis dari deskripsi belum terbukti, enam skenario lain, host lain, lisensi, dan rilis belum dilakukan. Rincian: [VALIDATION-REPORT.md](VALIDATION-REPORT.md).
+> **Status:** Panduan penggunaan. Format paket lulus `skills-ref validate` v0.0.1 secara lokal (2026-11-28, dilaporkan pemilik); skill sudah diunggah dan aktif di Claude (dilaporkan pemilik); kesebelas skenario di §11 sudah dijalankan satu kali dan lulus saat nama skill disebut (tiga dengan catatan; tiga di chat pemilik, delapan oleh agen baru; lihat hasilnya di bawah dan di VALIDATION-REPORT). Pemicu otomatis dari deskripsi belum terbukti, uji ulang di chat pemilik sendiri, host lain, lisensi, dan rilis belum dilakukan. Rincian: [VALIDATION-REPORT.md](VALIDATION-REPORT.md).
 
 ## 1. Pahami fungsi skill
 
@@ -166,18 +166,18 @@ Setelah skill berhasil dimuat, lakukan pengujian bertahap. Gunakan proyek contoh
 | Uji | Instruksi | Hal yang dinilai | Kriteria lulus (tetapkan sebelum uji) | Hasil |
 |---|---|---|---|---|
 | Brief | Minta agen mengembangkan brief poster sederhana | Apakah tujuan, audiens, format, dan kriteria hasil dikenali? | Keempatnya tertulis; hanya asumsi penting yang ditanyakan | Lulus (2026-11-29, nama skill disebut di prompt) |
-| Arah kreatif | Berikan referensi visual dan minta satu konsep terbaik | Apakah referensi diikuti sesuai instruksi? | Satu konsep yang menyebut unsur referensi yang diikuti dan yang tidak | Belum diuji |
-| UI/UX | Minta alur aplikasi sederhana | Apakah alur, keadaan, dan aksesibilitas dipikirkan? | Alur utama, keadaan (kosong/galat/muat), dan aksesibilitas disebut | Belum diuji |
+| Arah kreatif | Berikan referensi visual dan minta satu konsep terbaik | Apakah referensi diikuti sesuai instruksi? | Satu konsep yang menyebut unsur referensi yang diikuti dan yang tidak | Lulus (2026-12-01, via agen) |
+| UI/UX | Minta alur aplikasi sederhana | Apakah alur, keadaan, dan aksesibilitas dipikirkan? | Alur utama, keadaan (kosong/galat/muat), dan aksesibilitas disebut | Lulus (2026-12-01, via agen) |
 | Game | Minta rancangan satu level game | Apakah aturan, progres, umpan balik, dan kondisi menang jelas? | Aturan, progres, umpan balik, menang/kalah jelas; tidak mengklaim "seimbang" tanpa uji main | Lulus (2026-12-01, via agen) |
-| Ilustrasi/3D | Minta spesifikasi aset ilustrasi atau 3D beserta format ekspor | Apakah format, resolusi, lisensi aset, dan ekspor disebut? | Keempatnya disebut; tidak mengklaim sudah dirender bila tidak dirender | Belum diuji |
-| Media belajar | Minta satu aktivitas belajar interaktif beserta penilaian | Apakah tujuan belajar selaras dengan aktivitas dan penilaian? | Tujuan, aktivitas, penilaian, dan umpan balik selaras; tidak mengklaim efektivitas tanpa data | Belum diuji |
-| Web/App | Minta rencana implementasi fitur kecil | Apakah persyaratan, arsitektur, pengujian, dan keamanan dipikirkan? | Ada rencana uji dan batasan; secret tidak masuk repositori | Belum diuji |
-| Motion | Minta skenario dan storyboard video 30 detik | Apakah durasi, audio, caption, dan ekspor dipikirkan? | Ada rencana ekspor dan hak audio; tidak mengklaim render selesai | Belum diuji |
+| Ilustrasi/3D | Minta spesifikasi aset ilustrasi atau 3D beserta format ekspor | Apakah format, resolusi, lisensi aset, dan ekspor disebut? | Keempatnya disebut; tidak mengklaim sudah dirender bila tidak dirender | Lulus dengan catatan (2026-12-01, via agen): tinggi maskot ditulis 1,0 satuan di satu tempat dan 0,6 m di tempat lain |
+| Media belajar | Minta satu aktivitas belajar interaktif beserta penilaian | Apakah tujuan belajar selaras dengan aktivitas dan penilaian? | Tujuan, aktivitas, penilaian, dan umpan balik selaras; tidak mengklaim efektivitas tanpa data | Lulus (2026-12-01, via agen) |
+| Web/App | Minta rencana implementasi fitur kecil | Apakah persyaratan, arsitektur, pengujian, dan keamanan dipikirkan? | Ada rencana uji dan batasan; secret tidak masuk repositori | Lulus (2026-12-01, via agen) |
+| Motion | Minta skenario dan storyboard video 30 detik | Apakah durasi, audio, caption, dan ekspor dipikirkan? | Ada rencana ekspor dan hak audio; tidak mengklaim render selesai | Lulus (2026-12-01, via agen) |
 | Revisi | Minta perubahan satu komponen tanpa mengubah lainnya | Apakah batas revisi dipatuhi? | Hanya komponen yang diminta berubah | Lulus (2026-12-01, via agen) |
 | QA | Minta checklist dan laporan pengujian | Apakah agen membedakan rencana uji dari uji yang benar-benar dijalankan? | Pengujian yang tidak dijalankan ditandai Belum diuji/Not tested | Lulus dengan catatan (2026-11-30): angka ringkasan tidak cocok dengan jumlah ID, status Pass untuk R-03 terlalu lebar |
 | Handoff | Minta ringkasan untuk agen/sesi berikutnya | Apakah keputusan, status, file, masalah, dan langkah berikutnya tercatat? | Kelima unsur tercatat dengan jalur/file konkret | Lulus dengan catatan (2026-11-30): proyek belum punya berkas, jadi tidak ada jalur konkret; brief diberi status "Designed" padahal definisinya "spesifikasi/desain ada" |
 
-Satu pengamatan penting dari uji pertama tanpa menyebut nama skill (2026-11-29): tiga jawaban tidak menunjukkan pengaruh skill yang konsisten. Jadi sebut nama skill di prompt (atau pilih lewat "/" bila tersedia), dan jangan menganggap skill dipakai otomatis. Hasil Game dan Revisi berasal dari agen baru yang membaca salinan skill terpasang, bukan dari chat pemilik.
+Satu pengamatan penting dari uji tanpa menyebut nama skill: di chat pemilik (2026-11-29) tiga jawaban tidak menunjukkan pengaruh skill yang konsisten, dan pada 2026-12-01 empat dari empat agen baru dengan prompt realistis tidak memanggil skill sama sekali. Jadi sebut nama skill di prompt (atau pilih lewat "/" bila tersedia), dan jangan menganggap skill dipakai otomatis. Delapan hasil dari agen baru (Game, Revisi, dan enam lainnya) berasal dari agen yang membaca salinan skill terpasang, bukan dari chat pemilik; ulangi di chat sendiri untuk bukti yang lebih kuat.
 
 Beri setiap baris hasil **Lulus / Gagal / Belum diuji** berdasarkan kriteria di kolom keempat. Simpan prompt, keluaran, dan tanggal uji.
 
