@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented here.
 
-The project has not made an official 1.0.0 release. Format validation passed locally and the skill is active in Claude (both owner-reported). Five of eleven workflow scenarios passed when the skill was named; automatic discovery, the other scenarios, other hosts, license, and release remain pending.
+The project has not made an official 1.0.0 release. Format validation passed locally and the skill is active in Claude (both owner-reported). All eleven workflow scenarios passed once when the skill was named; automatic discovery, repeat runs in the owner's chats, other hosts, license, and release remain pending.
 
 ## [Unreleased]
 
@@ -53,10 +53,12 @@ The project has not made an official 1.0.0 release. Format validation passed loc
 
 ### Validation
 - Checked the copy of the skill active in the owner's Claude account (read from the agent session): 18 files, all identical to the runtime files of `main` at `6830d0e`.
-- Ran five of the eleven USER-GUIDE §11 scenarios (Brief, QA, Handoff in the owner's chats on 2026-11-29/30; Game and Revision by fresh agents on 2026-12-01). All passed; QA and Handoff with notes. One test without naming the skill showed no clear influence, so automatic discovery is not demonstrated. Details: VALIDATION-REPORT, "Behavioral test record".
+- Ran all eleven USER-GUIDE §11 scenarios once (Brief, QA, Handoff in the owner's chats on 2026-11-29/30; the other eight by fresh agents on 2026-12-01). All passed; QA, Handoff, and Illustration/3D with notes.
+- Discovery without naming the skill: no clear influence in the owner's test, and 0 of 4 fresh agents invoked the skill. Automatic discovery is not demonstrated. Details: VALIDATION-REPORT, "Behavioral test record".
+- Drafted a more explicit `description` (VALIDATION-REPORT, "Proposed description revision"). Not applied; awaiting owner approval.
 
 ### Changed
-- Updated README, INSTALLATION, USER-GUIDE (§11 results column), VALIDATION-REPORT, and the handoff record to this status. No runtime file, and none of the three v2.0 standards, was changed. Finding 17 remains deferred.
+- Updated README, INSTALLATION, USER-GUIDE (§11 results column), VALIDATION-REPORT, and the handoff record to this status. No runtime file, and none of the three v2.0 standards, was changed. Finding 17 is reopened as a proposal only.
 
 ## [2026-11-29] — Consistency revisions after audit
 
