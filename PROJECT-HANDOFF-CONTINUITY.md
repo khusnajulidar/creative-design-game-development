@@ -2,7 +2,7 @@
 
 > **Purpose:** This document is the handoff entry point for any AI agent, collaborator, or future session continuing the Creative Design & Game Development Studio project.
 >
-> **Record status:** Initial handoff record — created 2026-11-28; updated 2026-11-29 after the supporting-document audit  
+> **Record status:** Initial handoff record — created 2026-11-28; updated 2026-12-01 after the behavioral tests (audit completed 2026-11-29)  
 > **Repository:** `khusnajulidar/creative-design-game-development`  
 > **Primary branch:** `main`  
 > **Project release status:** Unreleased  
@@ -113,7 +113,7 @@ creative-design-game-development/
 
 Always check the live tree; this map is a guide, not proof that every path is present in every future revision.
 
-## 5. Confirmed progress and evidence as of 2026-11-28
+## 5. Confirmed progress and evidence as of 2026-12-01
 
 ### Completed / evidenced
 
@@ -129,6 +129,8 @@ Always check the live tree; this map is a guide, not proof that every path is pr
 | Claude activation | Completed | User confirmed the skill was active |
 | Initial Claude comprehension check | Performed | Claude summarized scope, workflow, QA, continuity, references, and templates; this is an initial smoke check, not comprehensive workflow validation |
 | ZIP vs `main` parity (checked 2026-11-29) | Partial | The ZIP uploaded to Claude matched all 18 runtime files of `main` at `4c2f045`; it differed in README, CHANGELOG, USER-GUIDE, and VALIDATION-REPORT, and did not include this handoff file. Not compared with later commits |
+| Claude copy parity (checked 2026-12-01) | Complete for the runtime files | The copy active in the owner's account held 18 files, all identical to the runtime files of `main` at `6830d0e` (observed via the account sync, not the upload screen) |
+| Behavioral tests | Partial | 5 of 11 USER-GUIDE §11 scenarios passed, one run each (Brief, QA, Handoff in the owner's chats; Game and Revision by fresh agents). Test without naming the skill: no clear influence. See VALIDATION-REPORT "Behavioral test record" |
 | GitHub source | Present | Repository `khusnajulidar/creative-design-game-development`, branch `main` |
 
 ### Validation command used by the user
@@ -156,8 +158,8 @@ This is a historical checkpoint only. The next agent must inspect the current br
 Do not describe the project as fully tested, fully verified, or released.
 
 1. **Supporting-document audit and reconciliation:** completed on 2026-11-29 for findings 1–16 (see §12 and CHANGELOG `[2026-11-29]`). Finding 17 (TTS example, trigger description) is deferred until workflow tests show a problem.
-2. **Exact ZIP-to-GitHub parity:** partially established. The ZIP uploaded to Claude matched all 18 runtime files of `main` at `4c2f045` (checked 2026-11-29). A new ZIP must be built from the revised `main`, compared (file list and hashes), validated with `skills-ref`, and re-uploaded.
-3. **Claude practical workflow testing:** only an initial skill comprehension/smoke check is confirmed. Representative end-to-end tasks have not yet been systematically tested.
+2. **Exact ZIP-to-GitHub parity:** established for the runtime files (2026-12-01: the active copy matches `main` at `6830d0e`, 18 of 18). The uploaded ZIP file's own SHA-256 was not compared.
+3. **Claude practical workflow testing:** 5 of 11 scenarios done (single runs). Automatic discovery not demonstrated. Remaining: creative direction, UI/UX, illustration/3D, learning media, web/app, motion; repeat runs of at least the discovery test.
 4. **Other AI hosts:** no installation or workflow validation is established for ChatGPT, Codex, or other agents.
 5. **Release readiness:** no official 1.0.0 package release or release tag has been confirmed.
 
@@ -222,7 +224,7 @@ Copy this prompt into a new AI agent/session:
 >
 > First read `PROJECT-HANDOFF-CONTINUITY.md`, then inspect the current `main` branch. Read `SKILL.md` and the three governing Studio standards: `CORE-SKILL-v2.0.md`, `SPECIALIST-REFERENCE-GUIDE-v2.0.md`, and `WORKFLOW-QA-TEMPLATES-v2.0.md`.
 >
-> Treat the three v2.0 standards as user-approved and protected. Do not modify them unless I explicitly authorize a specific change. Continue the active supporting-document audit in Section 7 of the handoff record. Verify current facts rather than trusting stale notes. Do not assume the local ZIP matches GitHub. Do not claim tests, installation, verification, or release without evidence.
+> Treat the three v2.0 standards as user-approved and protected. Do not modify them unless I explicitly authorize a specific change. Continue from the next actions in Section 10 of the handoff record (the Section 7 audit is complete; finding 17 is deferred). Verify current facts rather than trusting stale notes. Do not assume the local ZIP matches GitHub. Do not claim tests, installation, verification, or release without evidence.
 >
 > Before editing, report the current commit SHA, files inspected, confirmed state, proposed changes, and risks. Make only focused changes within the approved scope. After changes, fetch the files back, run appropriate checks, and update this handoff record with the exact commit, test evidence, unresolved items, and next action.
 
@@ -259,9 +261,9 @@ Never convert a plan into a completed status merely because the work is document
 1. ~~Complete the supporting-document audit and resolve the current version/status discrepancies.~~ Done 2026-11-29 (finding 17 deferred).
 2. ~~Present exact proposed revisions to the user; protect the three governing standards.~~ Done 2026-11-29.
 3. ~~After approval, apply focused updates to supporting docs and fetch them back for read-back verification.~~ Done 2026-11-29 (see §12).
-4. Rebuild a fresh ZIP from the reconciled GitHub source, preserving the correct root folder structure.
-5. Compare the ZIP contents with the GitHub source (file list and hashes) and record the result.
-6. Re-upload the fresh ZIP to Claude if needed, confirm activation, and run representative practical tasks.
+4. ~~Rebuild a fresh ZIP from the reconciled GitHub source.~~ Done 2026-11-29.
+5. ~~Compare the ZIP contents with the GitHub source and record the result.~~ Done 2026-11-29 (SHA-256 in VALIDATION-REPORT).
+6. ~~Re-upload the fresh ZIP to Claude and confirm.~~ Active copy verified 2026-12-01. Run the remaining scenarios and repeat the discovery test (owner decision whether to continue).
 7. Fix only evidenced defects, then rerun affected tests and regression checks.
 8. Test another target agent/platform only when the user chooses it and access is available.
 9. Prepare release notes and release package only after acceptance criteria are met and the user authorizes release.
@@ -290,6 +292,7 @@ Until then, keep the project marked **Unreleased**.
 |---|---|---|
 | 2026-11-28 | Initial handoff and continuity record created | Current conversation decisions, user-reported Windows validator result, user-confirmed Claude upload/activation, and GitHub repository inspection |
 | 2026-11-29 | Audit completed (17 findings; finding 17 deferred until tests show a problem) and revisions applied per owner-approved decisions A–D | Commits `fa18a53`, `b98d41a`, `3721d4c`, `e598a38`, `0fc5fca`, and the commit that added this row. Read back from GitHub after the pushes: 12 of the 14 changed files matched the prepared text byte for byte; `VALIDATION-REPORT.md` differs only by a trailing newline; this handoff file was checked by diff after its push. One sentence in `USER-GUIDE.md` was accidentally reordered in `e598a38` and restored in `0fc5fca`. 29 relative links checked, none broken. `CORE-SKILL-v2.0.md`, `SPECIALIST-REFERENCE-GUIDE-v2.0.md`, `WORKFLOW-QA-TEMPLATES-v2.0.md`, and `SKILL.md` unchanged |
-| — | Next update pending | Build the final ZIP from `main`, compare file list and hashes, record the validated snapshot hash, re-upload to Claude, run USER-GUIDE §11 tests, and record results |
+| 2026-12-01 | Behavioral test results and status update recorded | Commit that added this row. Active Claude copy compared file by file with the repository (18 of 18 identical); five §11 scenarios run and graded; README, INSTALLATION, USER-GUIDE §11, VALIDATION-REPORT, CHANGELOG, PROJECT-DECISIONS updated. Runtime files and the three v2.0 standards unchanged. Branch `record-validation` created on GitHub at `6830d0e` to satisfy a session hook; it carries no extra content |
+| — | Next update pending | Remaining §11 scenarios and repeat discovery test (if the owner chooses), license decision, release decision |
 
 **End of handoff record.**
